@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+01d71c5d8078c41ba086c3818e4710fb3ec882d5ae3042ec7c27b1b6510c722e  sc_vector_win_lin_v1.0.0.zip
+1dabcae760d7be635bb8b73100dea38a26538cd5607b6ef62aac8826089acbd9  install_vector.ps1
